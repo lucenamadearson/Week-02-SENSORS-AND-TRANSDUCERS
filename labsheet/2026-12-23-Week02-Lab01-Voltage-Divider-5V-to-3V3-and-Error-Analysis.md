@@ -88,10 +88,10 @@ tags:
 
 **A2. ต่อวงจรแบ่งแรงดัน** $V_{\text{in}}$ (`5V`) $\rightarrow R_1 \rightarrow$ **`TP1`** $\rightarrow R_2 \rightarrow$ `GND` แล้วเสียบสาย USB จ่ายไฟ
 
-1. วัด $V_{\text{in}}$ จริงที่ขา `5V`–`GND` `........ V`
+1. วัด $V_{\text{in}}$ จริงที่ขา `5V`–`GND` `5.118 V`
 2. คำนวณแรงดันทางทฤษฎีโดยใช้ **ค่า $R$ ที่วัดได้จริง**
    $$V_{\text{TP1,calc}} = V_{\text{in}} \cdot \frac{R_{2,\text{meas}}}{R_{1,\text{meas}} + R_{2,\text{meas}}} = \text{........ V}$$
-3. วัด $V_{\text{TP1,meas}}$ ด้วย DMM `........ V` $\rightarrow$ $\%\text{Error} = \dfrac{|V_{\text{meas}} - V_{\text{calc}}|}{V_{\text{calc}}} \times 100\% = \text{........ \%}$
+3. วัด $V_{\text{TP1,meas}}$ ด้วย DMM `3.064 V` $\rightarrow$ $\%\text{Error} = \dfrac{|V_{\text{meas}} - V_{\text{calc}}|}{V_{\text{calc}}} \times 100\% = \text{........ \%}$
 
  **เกณฑ์ผ่าน Part A** `%Error` ระหว่างค่าวัดกับค่าคำนวณ **`≤ 1 %`** *(ถ้าเกิน ให้ตรวจจุดสัมผัส Breadboard และย่านวัด DMM)*
 
